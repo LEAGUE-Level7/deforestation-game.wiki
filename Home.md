@@ -63,7 +63,12 @@ Game ideas
 
 # Gameplay: stationary user making decisions
 1. Feedback
-    1. Bars at the top (a la health bar): public opinion, funding/finances, available resources, staff, CO2 gauge
+    1. Bars at the top (a la health bar)
+        1. public opinion
+        2. funding/finances
+        3. available resources
+        4. staff
+        5. CO2 gauge
     2. Speech bubbles
     3. Newspaper headlines
     4. Social media feed w/public opinion
