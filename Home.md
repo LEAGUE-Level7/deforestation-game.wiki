@@ -6,27 +6,27 @@ TODO: fix formatting!
 # Brainstorming Sesh!
 
 1. Homelessness
-     a. Map of local food banks (targeted toward those in need)
-     b. Forum
-     c. Map of local food banks (targeted toward those who want to help)
-     d. Locator to connect people in need with people who want to help
-     e. Survival / resource mgmt game 
-         i. Play as someone who is struggling - goal is to generate more empathy
-         ii. Also gives statistics periodically
+     1. Map of local food banks (targeted toward those in need)
+     2. Forum
+     3. Map of local food banks (targeted toward those who want to help)
+     4. Locator to connect people in need with people who want to help
+     5. Survival / resource mgmt game 
+         1. Play as someone who is struggling - goal is to generate more empathy
+         2. Also gives statistics periodically
 2. Dangers of non-car transportation
-    a. Game: something like Subway Surfers
-        i. Every level shares a fact relating to bike safety
-    b. Game: reverse Subway Surfers (car trying to avoid cyclists)
-    c. Reporting service for cycling accidents (targeting bystanders)
+    1. Game: something like Subway Surfers
+        1. Every level shares a fact relating to bike safety
+    2. Game: reverse Subway Surfers (car trying to avoid cyclists)
+    3. Reporting service for cycling accidents (targeting bystanders)
 3. Deforestation
-    a. Informational app/game - e.g., rain that you tap and get info
-    b. Game: protect forest from corporations coming to cut it down
-    c. Resource mgmt game (wood/paper)
-        i. Keep forest functioning but also supply the economy (e.g. civilization)
-        ii. Goal: to educate how to use resources responsibly (sustainability)
-        iii. Show the repercussions of user decisions
-        iv. Important: keep balanced
-        v. Introduce random events like forest fires
+    1. Informational app/game - e.g., rain that you tap and get info
+    2. Game: protect forest from corporations coming to cut it down
+    3. Resource mgmt game (wood/paper)
+        1. Keep forest functioning but also supply the economy (e.g. civilization)
+        2. Goal: to educate how to use resources responsibly (sustainability)
+        3. Show the repercussions of user decisions
+        4. Important: keep balanced
+        5. Introduce random events like forest fires
 
 Homework!
     - pick a game to all try to get on the same page in terms of expectations/
@@ -37,29 +37,29 @@ Homework!
 
 Game ideas
 1. Items involved
-    a. 3-4 resources 
-    b. forest resources
-    c. people's happiness
+    1. 3-4 resources 
+    2. forest resources
+    3. people's happiness
 2. Actions
-    a. The games throws out random events
-    b. The player makes a decision (e.g. benefit environment, benefit corporation)
+    1. The games throws out random events
+    2. The player makes a decision (e.g. benefit environment, benefit corporation)
 3. Player Identity
-    a. Non-eco-minded corporation?
-    b. Evo-minded corporation?
+    1. Non-eco-minded corporation?
+    2. Evo-minded corporation?
 4. Win conditions
-    a. Corporation -> making more $ than competitors
-    b. Criteria by a certain time
-        i. Achieve equilibrium by a certain time
+    1. Corporation -> making more $ than competitors
+    2. Criteria by a certain time
+        1. Achieve equilibrium by a certain time
 5. Lose conditions
-    a. Forest gone (or 75% gone etc)
-    b. Corporation goes bankrupt
-    c. Lose investor/stakeholder(/public?) support
+    1. Forest gone (or 75% gone etc)
+    2. Corporation goes bankrupt
+    3. Lose investor/stakeholder(/public?) support
 6. UI
-    a. 3d top-down 
-    b. text-based
-    c. 2d w/shapes
-    d. stationary user who is sitting in an office making decisions 
-    e. focus on story over graphics
+    1. 3d top-down 
+    2. text-based
+    3. 2d w/shapes
+    4. stationary user who is sitting in an office making decisions 
+    5. focus on story over graphics
 
 # Gameplay: stationary user making decisions
 1. Feedback
@@ -97,27 +97,27 @@ Game ideas
 # Parts of the game
 1. Models (things in the game UI)
 2. Data
-    a. Acres of trees cut down
-    b. Acres of trees in forest
-    c. $ that the company happiness
-    d. Approval rating (as percentage)
-    e. # of followers
+    1. Acres of trees cut down
+    2. Acres of trees in forest
+    3. $ that the company happiness
+    4. Approval rating (as percentage)
+    5. # of followers
 3. Logic acting on that data
 4. State management / state machine
-    a. Menu
-        i. play game
-        ii. play saved game
-        iii. settings (change size of text, disable sounds, etc)
-    b. "Episode" state
-    c. Newspaper view
-    d. Social media feed view
-    e. Win/Lose screen
+    1. Menu
+        1. play game
+        2. play saved game
+        3. settings (change size of text, disable sounds, etc)
+    2. "Episode" state
+    3. Newspaper view
+    4. Social media feed view
+    5. Win/Lose screen
 5. Write the prompts & associate the decisions with value adjustments
-    a. Company goal approaching - do you cut down trees at higher rate to reach it?
-    b. Union strike
-    c. New law that limits amount of trees you can cut down / where you can cut trees down
+    1. Company goal approaching - do you cut down trees at higher rate to reach it?
+    2. Union strike
+    3. New law that limits amount of trees you can cut down / where you can cut trees down
 6. Write facts to display while game is loading
-    a. Lack of trees -> more CO2
+    1. Lack of trees -> more CO2
 7. Some way to save game state
 
 # Game Name Ideas:
