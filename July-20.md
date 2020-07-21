@@ -17,4 +17,6 @@
 
 * Feedback to the user
 
+* Include a graph of resources over time (if we have time after MVP is done)
+
 * Some type of formula to calculate a score at the end
