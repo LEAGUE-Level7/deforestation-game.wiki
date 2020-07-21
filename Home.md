@@ -101,7 +101,7 @@ Game ideas
     2. Acres of trees in forest
     3. $ that the company happiness
     4. Approval rating (as percentage)
-    5. # of followers
+    5. Number of followers
 3. Logic acting on that data
 4. State management / state machine
     1. Menu
