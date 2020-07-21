@@ -63,33 +63,28 @@ Game ideas
 
 # Gameplay: stationary user making decisions
 1. Feedback
-    a. Bars at the top (a la health bar but for public opinion)
-        i. public opinion
-        ii. funding/finances
-        iii. available resources
-        iv. staff?
-        v. CO2 gauge
-    b. Speech bubbles
-    c. Newspaper headlines
-    d. Social media feed w/public opinion
+    1. Bars at the top (a la health bar): public opinion, funding/finances, available resources, staff, CO2 gauge
+    2. Speech bubbles
+    3. Newspaper headlines
+    4. Social media feed w/public opinion
 2. Player Type
-    a. Paper manufacturing company X (can choose to be eco friendly or not)
+    1. Paper manufacturing company X (can choose to be eco friendly or not)
 3. Game Play
-    a. Episode-like prompts (daily)
-        i. Make choices 
-        ii. See repercussions
-            A. Bars - underlying values for each category that get updated
-        iii. Core: better for company = worse for environment & vice versa, need to balance
-    b. Display facts about deforestation periodically
-    c. Turn = series of decisions made (in a day) 
-        i. After that turn, you can see the repercussions from your decisions
-    d. In-app "purchases" or something you earn periodically that helps you in the game?
+    1. Episode-like prompts (daily)
+        1. Make choices 
+        2. See repercussions
+            1. Bars - underlying values for each category that get updated
+        3. Core: better for company = worse for environment & vice versa, need to balance
+    2. Display facts about deforestation periodically
+    3. Turn = series of decisions made (in a day) 
+        1. After that turn, you can see the repercussions from your decisions
+    4. In-app "purchases" or something you earn periodically that helps you in the game?
 4. Win/Lose conditions  
-    a. 1 year => business is considered successful
-    b. If fail miserably you can be stopped 
-        i. bankrupt
-        ii. resign due to public disgrace
-    c. Indefinite mode (no win condition)
+    1. 1 year => business is considered successful
+    2. If fail miserably you can be stopped 
+        1. bankrupt
+        2. resign due to public disgrace
+    3. Indefinite mode (no win condition)
 
 # Technology
 1. Unity (unanimous) 
