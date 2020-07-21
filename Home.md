@@ -3,7 +3,7 @@ Welcome to the deforestation-game wiki!
 TODO: create another page for these brainstorming notes and link to it here
 TODO: fix formatting!
 
-Brainstorming Sesh!
+# Brainstorming Sesh!
 
 1. Homelessness
      a. Map of local food banks (targeted toward those in need)
@@ -33,8 +33,8 @@ Homework!
       model for our game
         - Civilization 6!!!!!!!
 
-Minimum Viable Product (MVP)
-============================
+# Minimum Viable Product (MVP)
+
 Game ideas
 1. Items involved
     a. 3-4 resources 
@@ -61,7 +61,7 @@ Game ideas
     d. stationary user who is sitting in an office making decisions 
     e. focus on story over graphics
 
-Stationary user making decisions
+# Gameplay: stationary user making decisions
 1. Feedback
     a. Bars at the top (a la health bar but for public opinion)
         i. public opinion
@@ -91,10 +91,10 @@ Stationary user making decisions
         ii. resign due to public disgrace
     c. Indefinite mode (no win condition)
 
-Technology
-1. Unity
+# Technology
+1. Unity (unanimous) 
 
-Parts of the game
+# Parts of the game
 1. Models (things in the game UI)
 2. Data
     a. Acres of trees cut down
@@ -120,43 +120,24 @@ Parts of the game
     a. Lack of trees -> more CO2
 7. Some way to save game state
 
-Game Name Ideas:
+# Game Name Ideas:
 1. Collecting Paper
 2. Papeles Por Favor
 
-Game Slogans
+# Game Slogans
 1. "We have to TREEt the environment better"
 
-What type of UI
+# UI Brainstorming
 1. Text-based game lets us focus on the meat of the game instead of the visuals - can potentially do more
 2. Mix - both visuals and text (maybe text in between the batches of decisions)
 3. Simple visuals that convey the context of what is happening in the game - e.g., light day/dark night
 4. People with chat boxes that have dialog bubbles
 
-What do people want to work on?
+# What do people want to work on?
 1. Backend - Adi, Ryland
 2. UI (menus/controls) - Cindy, Ryland, Kevin
 3. Graphics/Art - Nadia, Kevin
 
-Approaches to starting
+# Approaches to starting
 1. Separate projects -> combine later
 2. Boilerplate project (Unity template?) -> everyone works off of that
-
-Next steps!
-- Manage text since a lot of the game revolves around that
-- Story at beginning (intro)
-- Create a skeleton for the app
-- Decide on the visual design of the game
-    - Start with placeholder visuals
-    - Pixel art later on
-- Build a prototype so everyone is on the same page
-    - proto.io / GIMP / InVisionApp.com
-        - App flow / mock up (user interface)
-    - Includes the core mechanics 
-        - Core logic?
-- First scrum master: Nadia!
-
-- Next class:
-    - Start prototype
-    - Solidify what the game play will be like (core mechanics)
-    - Pick some scenarios
